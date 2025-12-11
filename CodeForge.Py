@@ -166,7 +166,7 @@ try:
         else:
             print(f"[turquoise2]{HexToText(Msg)}[/turquoise2]", end='')
 
-    elif Funcs["Crypt"] == True:
+    elif Funcs["EnCrypt"] == True:
         encrypted = encrypt(Msg)
 
         if Funcs["Show"] == True:
